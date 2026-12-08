@@ -7,7 +7,7 @@ st.set_page_config(
     layout="wide"
 )
 
-with open("celebrate.html", "r", encoding="utf-8") as f:
+with open("celebrate/celebrate.html", "r", encoding="utf-8") as f:
     html = f.read()
 
 components.html(
